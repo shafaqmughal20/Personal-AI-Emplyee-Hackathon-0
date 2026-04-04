@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Inbox/email.md",
+                "file": "Approved/APPROVAL_client_inquiry_2026-04-04.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "email"
+              "title": "APPROVAL_client_inquiry_2026-04-04"
             }
           }
         ]
@@ -187,13 +187,24 @@
   "lastOpenFiles": [
     "Dashboard.md",
     "Inbox/email.md",
-    "Needs_Action/FILE_client_inquiry_1775248810_2026-04-04.md",
-    "Done/FILE_test_document_2026-04-04.md",
+    "Dashboard.md.tmp.610.1775334320368",
+    "Done/test_task.md",
+    "Done/email.md",
+    "Done/test_document.txt",
+    "Done/client_inquiry_1775248810.txt",
+    "Done/PLAN_client_inquiry_2026-04-04.md",
+    "Approved/APPROVAL_client_inquiry_2026-04-04.md",
+    "Pending_Approval/APPROVAL_client_inquiry_2026-04-04.md",
     "Plans/PLAN_client_inquiry_2026-04-04.md",
+    "Rejected/PLAN_client_inquiry_2026-04-04.md",
+    "Done/APPROVAL_client_inquiry_2026-04-04.md",
+    "Done/FILE_client_inquiry_1775248810_2026-04-04.md",
+    "Needs_Action/FILE_client_inquiry_1775248810_2026-04-04.md",
+    "Inbox/FILE_client_inquiry_1775248810_2026-04-04.md",
+    "Done/FILE_test_document_2026-04-04.md",
     "Inbox/test_task.md",
     "Dashboard.md.tmp.3080.1775249557464",
     "Done/PLAN_test_document_2026-04-04.md",
-    "Pending_Approval/APPROVAL_client_inquiry_2026-04-04.md",
     "Pending_Approval/APPROVAL_client_inquiry_2026-04-04.md.tmp.3080.1775249527095",
     "Plans/PLAN_test_document_2026-04-04.md",
     "Plans/PLAN_test_document_2026-04-04.md.tmp.3080.1775249513064",
@@ -202,8 +213,6 @@
     "Logs/2026-04-04.json",
     "Company_Handbook.md",
     "Inbox/client_inquiry_1775248810.txt",
-    "Inbox/test_document.txt",
-    "Company_Handbook.md.tmp.3080.1775247829373",
-    "Dashboard.md.tmp.3080.1775247800842"
+    "Inbox/test_document.txt"
   ]
 }
